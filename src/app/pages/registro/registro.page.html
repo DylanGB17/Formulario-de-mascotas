@@ -1,0 +1,93 @@
+<ion-header>
+  <ion-toolbar color="primary">
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/home" text=""></ion-back-button>
+    </ion-buttons>
+    <ion-title>Registro de Mascotas</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content class="ion-padding">
+
+  <div class="contenedor-formulario">
+
+    <ion-card>
+
+      <ion-card-header>
+        <ion-card-title>
+          Formulario de Registro de Mascota
+        </ion-card-title>
+        <ion-card-subtitle>
+          Completa los datos de tu mascota
+        </ion-card-subtitle>
+      </ion-card-header>
+
+      <ion-card-content>
+
+        <form #formulario="ngForm" (ngSubmit)="registrarMascota(formulario)">
+
+          <ion-item>
+            <ion-input label="Nombre de la mascota" labelPlacement="floating" placeholder="Ej. Max" type="text"
+              name="nombre" [(ngModel)]="mascota.nombre" required>
+            </ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-select label="Tipo de mascota" labelPlacement="floating" placeholder="Selecciona tu mascota"
+              name="tipo" [(ngModel)]="mascota.tipo" required>
+
+              <ion-select-option value="Perro">
+                Perro
+              </ion-select-option>
+
+              <ion-select-option value="Gato">
+                Gato
+              </ion-select-option>
+
+              <ion-select-option value="Ave">
+                Ave
+              </ion-select-option>
+
+              <ion-select-option value="Conejo">
+                Conejo
+              </ion-select-option>
+
+              <ion-select-option value="Pez">
+                Pez
+              </ion-select-option>
+
+              <ion-select-option value="Otro">
+                Otro
+              </ion-select-option>
+
+            </ion-select>
+          </ion-item>
+
+          <ion-item>
+            <ion-input label="Edad" labelPlacement="floating" placeholder="Edad en años" type="number" name="edad"
+              [(ngModel)]="mascota.edad" min="1" required>
+            </ion-input>
+          </ion-item>
+
+          <ion-item>
+            <ion-input label="Nombre del propietario (min 5 caracteres)" labelPlacement="floating"
+              placeholder="Nombre completo" type="text" name="propietario" [(ngModel)]="mascota.propietario"
+              minlength="5" required>
+            </ion-input>
+          </ion-item>
+
+          <ion-button expand="block" type="submit" class="boton-registrar" [disabled]="formulario.invalid">
+
+            <ion-icon name="paw" slot="start"></ion-icon>
+            Registrar mascota
+
+          </ion-button>
+
+        </form>
+
+      </ion-card-content>
+    </ion-card>
+
+  </div>
+
+</ion-content>

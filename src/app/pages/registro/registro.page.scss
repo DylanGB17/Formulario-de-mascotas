@@ -1,0 +1,46 @@
+.contenedor-formulario {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100%;
+}
+
+ion-card {
+    width: 100%;
+    max-width: 650px;
+    margin: 20px auto;
+    padding: 15px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.10);
+}
+
+ion-card-header {
+    text-align: center;
+    padding-bottom: 25px;
+}
+
+ion-card-title {
+
+    font-size: 23px;
+    font-weight: bold;
+}
+
+ion-card-subtitle {
+    margin-top: 10px;
+
+}
+
+ion-item {
+
+    margin-bottom: 12px;
+}
+
+
+
+.boton-registrar {
+    margin-top: 30px;
+    --border-radius: 9px;
+    --background: #3478e5;
+    font-weight: bold;
+    height: 45px;
+}
